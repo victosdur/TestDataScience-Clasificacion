@@ -7,7 +7,7 @@ Este [repositorio](https://github.com/victosdur/TestDataScience-Clasificacion.gi
 1. Clonar este repositorio/carpeta:
 
 ```
-git clone https://github.com/victosdur/VTD-TestDataScience-Clasificacion.git 
+git clone https://github.com/victosdur/TestDataScience-Clasificacion.git 
 ```
 
 2. Crear un entorno virtual (en concreto este proyecto se ha desarrollado usando Python3.10.11). Particularmente, me gusta crear un entorno virtual para cada proyecto que voy a llevar a cabo, para no mezclar dependencias que puedan ser requeridas en otros proyectos. Para ello suelo proceder con la herramienta `virtualenv` de Python. De la misma manera, por agilizar la creación y activación de los entornos, suelo denominarlos por `env`.
